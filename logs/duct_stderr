@@ -1,0 +1,228 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:47:12,072 [    INFO] Validating 196 files
+2026-12-13 06:47:23,137 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:47:24,074 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:47:24,098 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:47:24,148 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:47:24,176 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:47:24,521 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:47:24,521 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:47:24,642 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:47:25,154 [    INFO] [1/196] sub-Thy1-307/sub-Thy1-307_ses-20241125T090000_obj-1gnpfjr_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:47:25,984 [    INFO] [2/196] sub-Thy1-307/sub-Thy1-307_ses-20241125T090000_obj-64mtd5_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:47:26,140 [    INFO] [3/196] sub-Thy1-307/sub-Thy1-307_ses-20241125T090000_obj-my49cx_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:47:26,272 [    INFO] [4/196] sub-Thy1-307/sub-Thy1-307_ses-20241125T090000_obj-uvr085_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:47:26,313 [    INFO] [5/196] sub-Thy1-307/sub-Thy1-307_ses-20241125T090000_obj-1vh7mx7_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:47:26,573 [    INFO] [6/196] sub-Thy1-307/sub-Thy1-307_ses-20241125T090000_obj-gjfbgj_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:47:26,862 [    INFO] [7/196] sub-Thy1-307/sub-Thy1-307_ses-20240830T090000_obj-18t17hq_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:26,951 [    INFO] [8/196] sub-Thy1-307/sub-Thy1-307_ses-20240826T090000_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:30,828 [    INFO] [9/196] sub-Thy1-307/sub-Thy1-307_ses-20240830T090000_obj-zxzq9n_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:31,643 [    INFO] [10/196] sub-Thy1-307/sub-Thy1-307_ses-20241125T090000_obj-1vc2ur7_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:47:31,648 [    INFO] [11/196] sub-Thy1-307/sub-Thy1-307_ses-20240820T090000_obj-o65zag_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:31,754 [    INFO] [12/196] sub-Thy1-307/sub-Thy1-307_ses-20240830T090000_obj-wp111w_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:32,221 [    INFO] [13/196] sub-Thy1-307/sub-Thy1-307_ses-20241125T090000_obj-r37xuv_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:47:32,262 [    INFO] [14/196] sub-Thy1-307/sub-Thy1-307_ses-20240820T090000_obj-70bzie_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:32,462 [    INFO] [15/196] sub-Thy1-307/sub-Thy1-307_ses-20241125T090000_obj-1uwe493_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:32,805 [    INFO] [16/196] sub-Thy1-307/sub-Thy1-307_ses-20241125T090000_obj-1x5zgd4_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:37,015 [    INFO] [17/196] sub-Thy1-307/sub-Thy1-307_ses-20240911T090000_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:37,775 [    INFO] [18/196] sub-Thy1-293/sub-Thy1-293_ses-20240419T090000_obj-1q1yjut_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:37,935 [    INFO] [19/196] sub-Thy1-293/sub-Thy1-293_ses-20240419T090000_obj-8g9vbq_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:37,971 [    INFO] [20/196] sub-Thy1-293/sub-Thy1-293_ses-20240419T090000_obj-gut8i0_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:38,781 [    INFO] [21/196] sub-Thy1-152/sub-Thy1-152_ses-20230926T090000_obj-1r8sgo9_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:38,863 [    INFO] [22/196] sub-Thy1-152/sub-Thy1-152_ses-20230926T090000_obj-1m2ligi_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:38,874 [    INFO] [23/196] sub-Thy1-152/sub-Thy1-152_ses-20230926T090000_obj-1wtjyx2_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:39,041 [    INFO] [24/196] sub-Thy1-152/sub-Thy1-152_ses-20230926T090000_obj-1p7lgg3_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:43,128 [    INFO] [25/196] sub-Thy1-260/sub-Thy1-260_ses-20240417T090000_obj-1pc7wki_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:43,681 [    INFO] [26/196] sub-Thy1-260/sub-Thy1-260_ses-20240417T090000_obj-3jmi5r_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:43,843 [    INFO] [27/196] sub-Thy1-260/sub-Thy1-260_ses-20240417T090000_obj-3hwoyl_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:44,125 [    INFO] [28/196] sub-Thy1-301/sub-Thy1-301_ses-20241218T090000_obj-e24pbi_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:47:44,574 [    INFO] [29/196] sub-Thy1-260/sub-Thy1-260_ses-20240425T090000_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:44,647 [    INFO] [30/196] sub-Thy1-301/sub-Thy1-301_ses-20240731T090000_obj-r872nr_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:44,981 [    INFO] [31/196] sub-Thy1-301/sub-Thy1-301_ses-20240807T090000_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:45,025 [    INFO] [32/196] sub-Thy1-301/sub-Thy1-301_ses-20240827T090000_obj-2zqmu3_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:48,469 [    INFO] [33/196] sub-Thy1-301/sub-Thy1-301_ses-20241218T090000_obj-18acqoh_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:47:48,937 [    INFO] [34/196] sub-Thy1-301/sub-Thy1-301_ses-20240730T090000_obj-simr5s_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:49,830 [    INFO] [35/196] sub-Thy1-301/sub-Thy1-301_ses-20241218T090000_obj-138detk_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:47:50,177 [    INFO] [36/196] sub-Thy1-301/sub-Thy1-301_ses-20241218T090000_obj-ucynai_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:47:50,350 [    INFO] [37/196] sub-Thy1-301/sub-Thy1-301_ses-20241218T090000_obj-123oca2_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:50,912 [    INFO] [38/196] sub-Thy1-301/sub-Thy1-301_ses-20240731T090000_obj-mbkqzu_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:50,938 [    INFO] [39/196] sub-Thy1-301/sub-Thy1-301_ses-20240801T090000_obj-ing17i_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:50,957 [    INFO] [40/196] sub-Thy1-301/sub-Thy1-301_ses-20240731T090000_obj-1amhfvq_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:54,596 [    INFO] [41/196] sub-Thy1-301/sub-Thy1-301_ses-20240801T090000_obj-jrdwwx_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:54,810 [    INFO] [42/196] sub-Thy1-301/sub-Thy1-301_ses-20240731T090000_obj-coabye_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:55,123 [    INFO] [43/196] sub-Thy1-301/sub-Thy1-301_ses-20241218T090000_obj-1hlnr8m_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:47:56,436 [    INFO] [44/196] sub-Thy1-301/sub-Thy1-301_ses-20240730T090000_obj-1dpdfre_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:56,437 [    INFO] [45/196] sub-Thy1-301/sub-Thy1-301_ses-20240801T090000_obj-1vtbd0z_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:57,520 [    INFO] [46/196] sub-Thy1-301/sub-Thy1-301_ses-20240729T090000_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:57,615 [    INFO] [47/196] sub-Thy1-301/sub-Thy1-301_ses-20241111T090000_obj-78t8dx_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:57,755 [    INFO] [48/196] sub-Thy1-301/sub-Thy1-301_ses-20241111T090000_obj-e88kld_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:47:59,832 [    INFO] [49/196] sub-Thy1-301/sub-Thy1-301_ses-20241218T090000_obj-1ma592f_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:48:00,282 [    INFO] [50/196] sub-Thy1-301/sub-Thy1-301_ses-20241218T090000_obj-1ek7sp8_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:48:00,812 [    INFO] [51/196] sub-Thy1-301/sub-Thy1-301_ses-20240827T090000_obj-1we9xr9_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:02,494 [    INFO] [52/196] sub-Thy1-288/sub-Thy1-288_ses-20240426T090000_obj-tfohhp_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:02,627 [    INFO] [53/196] sub-Thy1-288/sub-Thy1-288_ses-20240506T090000_obj-stkfl3_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:03,762 [    INFO] [54/196] sub-Thy1-288/sub-Thy1-288_ses-20240426T090000_obj-suovv2_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:03,771 [    INFO] [55/196] sub-Thy1-288/sub-Thy1-288_ses-20240430T090000_obj-9695s3_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:04,049 [    INFO] [56/196] sub-Thy1-288/sub-Thy1-288_ses-20240506T090000_obj-14xzp2x_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:05,844 [    INFO] [57/196] sub-Thy1-288/sub-Thy1-288_ses-20240528T090000_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:06,589 [    INFO] [58/196] sub-Thy1-288/sub-Thy1-288_ses-20240606T090000_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:06,700 [    INFO] [59/196] sub-Thy1-288/sub-Thy1-288_ses-20240430T090000_obj-5gpe5u_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:08,374 [    INFO] [60/196] sub-Thy1-288/sub-Thy1-288_ses-20240430T090000_obj-19or6c5_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:08,727 [    INFO] [61/196] sub-Thy1-332/sub-Thy1-332_ses-20250131T090000_obj-kh6keg_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:10,024 [    INFO] [62/196] sub-Thy1-332/sub-Thy1-332_ses-20250212T090000_obj-ezzw3j_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:10,202 [    INFO] [63/196] sub-Thy1-332/sub-Thy1-332_ses-20250204T090000_obj-1w1jh8o_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:10,274 [    INFO] [64/196] sub-Thy1-332/sub-Thy1-332_ses-20250131T090000_obj-c7r8oe_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:11,574 [    INFO] [65/196] sub-Thy1-332/sub-Thy1-332_ses-20250131T090000_obj-1epb1qg_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:12,495 [    INFO] [66/196] sub-Thy1-332/sub-Thy1-332_ses-20250131T090000_obj-1fty9dz_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:12,962 [    INFO] [67/196] sub-Thy1-332/sub-Thy1-332_ses-20250212T090000_obj-1knn2yy_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:14,398 [    INFO] [68/196] sub-Thy1-332/sub-Thy1-332_ses-20250131T090000_obj-1d62gls_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:15,189 [    INFO] [69/196] sub-Thy1-332/sub-Thy1-332_ses-20250204T090000_obj-w53iy8_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:16,294 [    INFO] [70/196] sub-Thy1-332/sub-Thy1-332_ses-20250212T090000_obj-lbc9ul_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:16,754 [    INFO] [71/196] sub-Thy1-332/sub-Thy1-332_ses-20250212T090000_obj-mbk6cj_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:17,042 [    INFO] [72/196] sub-Thy1-332/sub-Thy1-332_ses-20250204T090000_obj-1wmldue_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:18,053 [    INFO] [73/196] sub-Thy1-332/sub-Thy1-332_ses-20250204T090000_obj-1sglyx3_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:18,912 [    INFO] [74/196] sub-Thy1-332/sub-Thy1-332_ses-20250204T090000_obj-48ekt2_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:19,143 [    INFO] [75/196] sub-Thy1-332/sub-Thy1-332_ses-20250206T090000_obj-1om1myo_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:20,246 [    INFO] [76/196] sub-Thy1-332/sub-Thy1-332_ses-20250204T090000_obj-objnjh_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:21,902 [    INFO] [77/196] sub-Thy1-332/sub-Thy1-332_ses-20250206T090000_obj-35xk80_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:22,617 [    INFO] [78/196] sub-Thy1-332/sub-Thy1-332_ses-20250131T090000_obj-1nyzyjh_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:22,746 [    INFO] [79/196] sub-Thy1-332/sub-Thy1-332_ses-20250131T090000_obj-1i1rcyu_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:23,432 [    INFO] [80/196] sub-Thy1-332/sub-Thy1-332_ses-20250204T090000_obj-10btqhd_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:23,881 [    INFO] [81/196] sub-Thy1-332/sub-Thy1-332_ses-20250212T090000_obj-tqb3tg_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:25,072 [    INFO] [82/196] sub-Thy1-332/sub-Thy1-332_ses-20250206T090000_obj-734mxf_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:25,220 [    INFO] [83/196] sub-Thy1-332/sub-Thy1-332_ses-20250204T090000_obj-1b0d2wk_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:26,388 [    INFO] [84/196] sub-Thy1-332/sub-Thy1-332_ses-20250206T090000_obj-ig3no9_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:27,845 [    INFO] [85/196] sub-Thy1-332/sub-Thy1-332_ses-20250131T090000_obj-g7qgdy_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:28,769 [    INFO] [86/196] sub-Thy1-332/sub-Thy1-332_ses-20250212T090000_obj-3mgjjz_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:28,859 [    INFO] [87/196] sub-Thy1-332/sub-Thy1-332_ses-20250204T090000_obj-65ua9u_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:29,225 [    INFO] [88/196] sub-Thy1-332/sub-Thy1-332_ses-20250131T090000_obj-1gwq9qq_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:30,080 [    INFO] [89/196] sub-Thy1-332/sub-Thy1-332_ses-20250212T090000_obj-1p1gjn5_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:31,121 [    INFO] [90/196] sub-Thy1-332/sub-Thy1-332_ses-20250206T090000_obj-1sttg9l_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:31,642 [    INFO] [91/196] sub-Thy1-332/sub-Thy1-332_ses-20250212T090000_obj-1dvqcfh_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:32,713 [    INFO] [92/196] sub-B6-247/sub-B6-247_ses-20250610T090000_obj-1bhhyhj_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:34,031 [    INFO] [93/196] sub-B6-247/sub-B6-247_ses-20250610T090000_obj-fx3vfo_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:34,229 [    INFO] [94/196] sub-Thy1-302/sub-Thy1-302_ses-20241118T090000_obj-17kh3r_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:48:34,284 [    INFO] [95/196] sub-Thy1-302/sub-Thy1-302_ses-20241118T090000_obj-3mpipd_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:48:34,878 [    INFO] [96/196] sub-B6-247/sub-B6-247_ses-20250610T090000_obj-ar4omj_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:35,274 [    INFO] [97/196] sub-Thy1-302/sub-Thy1-302_ses-20241118T090000_obj-2okokb_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:48:36,122 [    INFO] [98/196] sub-Thy1-302/sub-Thy1-302_ses-20241118T090000_obj-1uc4a92_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:48:37,894 [    INFO] [99/196] sub-Thy1-302/sub-Thy1-302_ses-20240729T090000_obj-15vblw6_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:38,677 [    INFO] [100/196] sub-Thy1-302/sub-Thy1-302_ses-20240726T090000_obj-1dl24pg_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:39,716 [    INFO] [101/196] sub-Thy1-302/sub-Thy1-302_ses-20240730T090000_obj-nx12kk_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:40,485 [    INFO] [102/196] sub-Thy1-302/sub-Thy1-302_ses-20241118T090000_obj-1j2ri3l_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:48:40,709 [    INFO] [103/196] sub-Thy1-302/sub-Thy1-302_ses-20240729T090000_obj-neoouh_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:40,987 [    INFO] [104/196] sub-Thy1-302/sub-Thy1-302_ses-20240729T090000_obj-11p417u_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:41,149 [    INFO] [105/196] sub-Thy1-302/sub-Thy1-302_ses-20240801T090000_obj-1hl4sqe_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:42,154 [    INFO] [106/196] sub-Thy1-302/sub-Thy1-302_ses-20240726T090000_obj-19tu9yk_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:43,919 [    INFO] [107/196] sub-Thy1-302/sub-Thy1-302_ses-20241118T090000_obj-w5zt1c_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:44,459 [    INFO] [108/196] sub-Thy1-302/sub-Thy1-302_ses-20240801T090000_obj-1t3wgys_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:45,006 [    INFO] [109/196] sub-Thy1-302/sub-Thy1-302_ses-20241118T090000_obj-1ichw9g_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:48:45,459 [    INFO] [110/196] sub-Thy1-302/sub-Thy1-302_ses-20241118T090000_obj-69yc6o_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:48:46,259 [    INFO] [111/196] sub-Thy1-302/sub-Thy1-302_ses-20241118T090000_obj-1kq8f2v_behavior+image+ophys.nwb: 3 issues
+2026-12-13 06:48:46,369 [    INFO] [112/196] sub-Thy1-302/sub-Thy1-302_ses-20240730T090000_obj-1gkyv4h_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:46,966 [    INFO] [113/196] sub-Thy1-302/sub-Thy1-302_ses-20241118T090000_obj-1panrx9_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:47,827 [    INFO] [114/196] sub-Thy1-302/sub-Thy1-302_ses-20240801T090000_obj-1uqo4ja_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:49,526 [    INFO] [115/196] sub-Thy1-302/sub-Thy1-302_ses-20240730T090000_obj-1q1e47b_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:50,400 [    INFO] [116/196] sub-Thy1-302/sub-Thy1-302_ses-20240729T090000_obj-18vjn26_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:51,370 [    INFO] [117/196] sub-Thy1-211/sub-Thy1-211_ses-20240110T090000_obj-1hqhju0_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:52,138 [    INFO] [118/196] sub-Thy1-211/sub-Thy1-211_ses-20240110T090000_obj-lbhefi_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:52,554 [    INFO] [119/196] sub-Thy1-211/sub-Thy1-211_ses-20231218T090000_obj-1ovukzp_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:52,653 [    INFO] [120/196] sub-Thy1-211/sub-Thy1-211_ses-20240115T090000_obj-1v74mhz_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:53,190 [    INFO] [121/196] sub-Thy1-211/sub-Thy1-211_ses-20240110T090000_obj-1u4ir5f_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:53,624 [    INFO] [122/196] sub-Thy1-211/sub-Thy1-211_ses-20231218T090000_obj-ur0qly_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:55,712 [    INFO] [123/196] sub-Thy1-211/sub-Thy1-211_ses-20231218T090000_obj-tq0wis_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:56,839 [    INFO] [124/196] sub-Thy1-211/sub-Thy1-211_ses-20240115T090000_obj-x9jumw_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:57,693 [    INFO] [125/196] sub-Thy1-211/sub-Thy1-211_ses-20240115T090000_obj-1vg47xv_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:58,359 [    INFO] [126/196] sub-Thy1-211/sub-Thy1-211_ses-20231218T090000_obj-j4hp15_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:58,463 [    INFO] [127/196] sub-Thy1-211/sub-Thy1-211_ses-20240110T090000_obj-rqixm_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:59,063 [    INFO] [128/196] sub-Thy1-110/sub-Thy1-110_ses-20230926T090000_obj-j3ip5x_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:59,141 [    INFO] [129/196] sub-Thy1-211/sub-Thy1-211_ses-20240115T090000_obj-16d4taz_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:48:59,906 [    INFO] [130/196] sub-Thy1-110/sub-Thy1-110_ses-20230926T090000_obj-fmduks_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:01,979 [    INFO] [131/196] sub-Thy1-110/sub-Thy1-110_ses-20230926T090000_obj-160t10r_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:03,072 [    INFO] [132/196] sub-Thy1-296/sub-Thy1-296_ses-20240418T090000_obj-izu9rr_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:04,057 [    INFO] [133/196] sub-Thy1-296/sub-Thy1-296_ses-20240418T090000_obj-1599ccg_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:04,547 [    INFO] [134/196] sub-Thy1-296/sub-Thy1-296_ses-20240501T090000_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:04,687 [    INFO] [135/196] sub-Thy1-296/sub-Thy1-296_ses-20240418T090000_obj-id2bqu_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:05,254 [    INFO] [136/196] sub-B6-251/sub-B6-251_ses-20250617T090000_obj-b8w536_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:05,608 [    INFO] [137/196] sub-B6-251/sub-B6-251_ses-20250617T090000_obj-r6w545_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:05,884 [    INFO] [138/196] sub-B6-251/sub-B6-251_ses-20250617T090000_obj-lbv217_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:08,324 [    INFO] [139/196] sub-Thy1-153/sub-Thy1-153_ses-20230718T090000_obj-rtjbg_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:09,216 [    INFO] [140/196] sub-Thy1-153/sub-Thy1-153_ses-20230718T090000_obj-pgw89g_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:09,713 [    INFO] [141/196] sub-Thy1-153/sub-Thy1-153_ses-20230718T090000_obj-16i9uyl_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:11,097 [    INFO] [142/196] sub-Thy1-153/sub-Thy1-153_ses-20230718T090000_obj-1mqftu1_behavior+image+ophys.nwb: 6 issues
+2026-12-13 06:49:11,633 [    INFO] [143/196] sub-Thy1-306/sub-Thy1-306_ses-20250205T090000_obj-eexdyg_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:11,734 [    INFO] [144/196] sub-Thy1-306/sub-Thy1-306_ses-20250207T090000_obj-18xyx4t_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:12,291 [    INFO] [145/196] sub-Thy1-306/sub-Thy1-306_ses-20250207T090000_obj-ijlw20_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:12,379 [    INFO] [146/196] sub-Thy1-306/sub-Thy1-306_ses-20250207T090000_obj-16bvk37_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:14,944 [    INFO] [147/196] sub-Thy1-306/sub-Thy1-306_ses-20250207T090000_obj-yv4h61_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:15,690 [    INFO] [148/196] sub-Thy1-306/sub-Thy1-306_ses-20250207T090000_obj-1adacwr_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:16,243 [    INFO] [149/196] sub-Thy1-306/sub-Thy1-306_ses-20250207T090000_obj-1ccusx6_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:16,854 [    INFO] [150/196] sub-Thy1-306/sub-Thy1-306_ses-20250205T090000_obj-1nyi0u7_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:17,600 [    INFO] [151/196] sub-Thy1-306/sub-Thy1-306_ses-20250205T090000_obj-1eb76an_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:17,677 [    INFO] [152/196] sub-Thy1-306/sub-Thy1-306_ses-20250205T090000_obj-fq6te9_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:18,551 [    INFO] [153/196] sub-Thy1-207/sub-Thy1-207_ses-20240115T090000_obj-1n1lo3e_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:18,875 [    INFO] [154/196] sub-Thy1-207/sub-Thy1-207_ses-20231218T090000_obj-8a61t1_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:21,487 [    INFO] [155/196] sub-Thy1-207/sub-Thy1-207_ses-20240401T090000_obj-17az7li_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:22,252 [    INFO] [156/196] sub-Thy1-207/sub-Thy1-207_ses-20231221T090000_obj-1giulmr_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:22,461 [    INFO] [157/196] sub-Thy1-207/sub-Thy1-207_ses-20231221T090000_obj-kd07ag_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:23,041 [    INFO] [158/196] sub-Thy1-207/sub-Thy1-207_ses-20231218T090000_obj-1c08m32_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:23,942 [    INFO] [159/196] sub-Thy1-207/sub-Thy1-207_ses-20240110T090000_obj-v0q64q_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:24,317 [    INFO] [160/196] sub-Thy1-207/sub-Thy1-207_ses-20240110T090000_obj-q1wher_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:24,630 [    INFO] [161/196] sub-Thy1-207/sub-Thy1-207_ses-20240401T090000_obj-1n3p9vu_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:25,160 [    INFO] [162/196] sub-Thy1-207/sub-Thy1-207_ses-20240115T090000_obj-1nvt2i2_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:27,818 [    INFO] [163/196] sub-Thy1-207/sub-Thy1-207_ses-20240110T090000_obj-1fscpyu_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:28,638 [    INFO] [164/196] sub-Thy1-207/sub-Thy1-207_ses-20240110T090000_obj-1wnp95a_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:28,787 [    INFO] [165/196] sub-Thy1-207/sub-Thy1-207_ses-20231218T090000_obj-6q0513_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:29,306 [    INFO] [166/196] sub-Thy1-207/sub-Thy1-207_ses-20240115T090000_obj-1sd8de8_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:30,189 [    INFO] [167/196] sub-Thy1-207/sub-Thy1-207_ses-20240115T090000_obj-1mkg3h8_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:30,675 [    INFO] [168/196] sub-Thy1-207/sub-Thy1-207_ses-20231218T090000_obj-1dh8a1x_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:30,982 [    INFO] [169/196] sub-B6-248/sub-B6-248_ses-20250612T090000_obj-1h2x19_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:31,961 [    INFO] [170/196] sub-B6-248/sub-B6-248_ses-20250612T090000_obj-1pc4ouz_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:34,722 [    INFO] [171/196] sub-Thy1-280/sub-Thy1-280_ses-20240424T090000_obj-iqgxt5_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:34,759 [    INFO] [172/196] sub-B6-248/sub-B6-248_ses-20250612T090000_obj-6c5m2e_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:34,932 [    INFO] [173/196] sub-Thy1-280/sub-Thy1-280_ses-20240416T090000_obj-18kl1sk_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:35,617 [    INFO] [174/196] sub-Thy1-280/sub-Thy1-280_ses-20240416T090000_obj-zefpmf_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:36,187 [    INFO] [175/196] sub-Thy1-280/sub-Thy1-280_ses-20240416T090000_obj-143169k_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:36,522 [    INFO] [176/196] sub-Thy1-280/sub-Thy1-280_ses-20240424T090000_obj-33aznv_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:37,144 [    INFO] [177/196] sub-Thy1-280/sub-Thy1-280_ses-20240419T090000_obj-1ru9zjt_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:38,264 [    INFO] [178/196] sub-Thy1-280/sub-Thy1-280_ses-20240419T090000_obj-1f7084a_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:40,507 [    INFO] [179/196] sub-Thy1-335/sub-Thy1-335_ses-20250224T090000_obj-1p1hioz_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:40,916 [    INFO] [180/196] sub-Thy1-335/sub-Thy1-335_ses-20250219T090000_obj-1yto2oi_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:41,134 [    INFO] [181/196] sub-Thy1-335/sub-Thy1-335_ses-20250217T090000_obj-1oxmx7m_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:41,636 [    INFO] [182/196] sub-Thy1-335/sub-Thy1-335_ses-20250224T090000_obj-10irhfm_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:41,835 [    INFO] [183/196] sub-Thy1-335/sub-Thy1-335_ses-20250219T090000_obj-srysa0_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:42,611 [    INFO] [184/196] sub-Thy1-335/sub-Thy1-335_ses-20250219T090000_obj-13883uj_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:43,192 [    INFO] [185/196] sub-Thy1-335/sub-Thy1-335_ses-20250219T090000_obj-d70xag_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:44,342 [    INFO] [186/196] sub-Thy1-335/sub-Thy1-335_ses-20250224T090000_obj-rwaja0_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:46,402 [    INFO] [187/196] sub-Thy1-335/sub-Thy1-335_ses-20250224T090000_obj-ix9s1f_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:47,016 [    INFO] [188/196] sub-Thy1-335/sub-Thy1-335_ses-20250224T090000_obj-1vrsu2l_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:47,250 [    INFO] [189/196] sub-Thy1-335/sub-Thy1-335_ses-20250219T090000_obj-ck7gq3_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:47,498 [    INFO] [190/196] sub-Thy1-335/sub-Thy1-335_ses-20250219T090000_obj-1mgf1od_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:48,112 [    INFO] [191/196] sub-Thy1-335/sub-Thy1-335_ses-20250224T090000_obj-1i85o75_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:48,601 [    INFO] [192/196] sub-Thy1-335/sub-Thy1-335_ses-20250224T090000_obj-1jgam21_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:48,985 [    INFO] [193/196] sub-Thy1-335/sub-Thy1-335_ses-20250224T090000_obj-v06n2i_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:50,702 [    INFO] [194/196] sub-Thy1-335/sub-Thy1-335_ses-20250217T090000_obj-1grkqxf_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:52,040 [    INFO] [195/196] sub-Thy1-335/sub-Thy1-335_ses-20250224T090000_obj-13ccdfe_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:53,418 [    INFO] [196/196] sub-Thy1-335/sub-Thy1-335_ses-20250217T090000_obj-1e8xy63_behavior+image+ophys.nwb: 4 issues
+2026-12-13 06:49:54,695 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 959
+By severity:
+  WARNING: 763
+  INFO: 196
+By validator:
+  nwbinspector: 763
+  dandi: 196
+By standard:
+  N/A: 763
+  DANDI-LAYOUT: 196
+2026-12-13 06:49:54,698 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.47.10Z-3934.log
+2026-12-13 06:49:55,479 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.49.55Z-47324.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
